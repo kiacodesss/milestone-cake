@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Milestone Cake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <!-- The cake gets drawn into this SVG by script.js -->
+    <svg id="cake" viewBox="0 0 600 480" role="img" aria-label="Customizable birthday cake"></svg>
+
+    <section class="panel" aria-label="Cake controls">
+      <div class="row">
+        <label for="count">Followers</label>
+        <input id="count" type="text" inputmode="numeric" maxlength="7" value="1000" />
+        <div class="chips" id="chips">
+          <button data-n="100">100</button>
+          <button data-n="500">500</button>
+          <button data-n="1000">1K</button>
+          <button data-n="5000">5K</button>
+          <button data-n="10000">10K</button>
+        </div>
+      </div>
+
+      <div class="row">
+        <label>Frosting</label>
+        <div class="swatches" id="frost"></div>
+      </div>
+
+      <div class="row">
+        <label>Accent</label>
+        <div class="swatches" id="accent"></div>
+      </div>
+
+      <div class="row">
+        <label>Candles</label>
+        <div class="swatches" id="candle"></div>
+      </div>
+
+      <div class="row">
+        <label>Toppings</label>
+        <div class="toggles">
+          <label><input type="checkbox" id="stars" checked /> stars</label>
+          <label><input type="checkbox" id="swirls" checked /> swirls</label>
+          <label><input type="checkbox" id="sprinkles" checked /> sprinkles</label>
+          <label><input type="checkbox" id="border" checked /> piped border</label>
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="caption">Caption</label>
+        <input id="caption" type="text" maxlength="40" placeholder="leave empty for “1,000 followers”" />
+      </div>
+
+      <div class="actions">
+        <button id="wish" class="primary">Celebration time!</button>
+        <button id="save">Save as PNG</button>
+      </div>
+    </section>
+
+<div class="relight-wrap" id="relightWrap" hidden>
+  <button id="relight">Relight candles</button>
+</div>
+</main>
+
+  <script src="script.js"></script>
+</body>
+</html>
